@@ -3,68 +3,49 @@ using UnityEngine;
 public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] private float maxHealth = 30f;
-    [SerializeField] private float currentHealth = 0f;
+    [SerializeField] private float currentHealth;
     [SerializeField] private float regenRate = 3f;
-    [SerializeField] private GameObject burnEffect = null;
-    [SerializeField] private GameObject regenEffect = null;
-    private bool isBurning = false;
-    private bool isRegenerating = false;
-    private bool isDead = false;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Awake()
+    [SerializeField] private GameObject burnEffect;
+    [SerializeField] private GameObject regenEffect;
+
+    private FlameDamage source;
+    public float Health => currentHealth;
+
+    private void Awake()
     {
         currentHealth = maxHealth;
+        burnEffect.SetActive(false);
+        regenEffect.SetActive(false);
     }
 
     public void TakeDamage(float amount)
     {
-        if (isDead || amount <= 0f) return;
-
-        currentHealth -= amount;
-        if (currentHealth <= 0)
-        {
-            currentHealth = 0;
-            Die();
-        }
-    }
-
-    private void Die()
-    {
-        // Handle death logic here (e.g., play death animation, disable enemy, etc.)
-        isDead = true;
-        gameObject.SetActive(false); // Disable the enemy GameObject
-        // You can also add additional logic for when the enemy dies, such as dropping loot or notifying other systems.
+        if (currentHealth <= 0f || amount <= 0f) return;
+        currentHealth = Mathf.Max(0, currentHealth - amount);
+        if (currentHealth <= 0f) gameObject.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.TryGetComponent(out FlameDamage flameDamage))
-        {
-            isBurning = true;
-        }
+        if (other.TryGetComponent(out FlameDamage flame)) source = flame;
     }
 
     private void OnTriggerExit2D(Collider2D other)
     {
-        if (other.TryGetComponent(out FlameDamage flameDamage))
-        {
-            isBurning = false;
-        }
+        if (other.TryGetComponent(out FlameDamage flame) && source == flame) source = null;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        isRegenerating = false;
-        if (!isDead && !isBurning && currentHealth < maxHealth)
-        {
+        if (Time.timeScale == 0f) return;
+        // Выключение объекта струи не всегда сопровождается событием выхода.
+        if (source && !source.isActiveAndEnabled) source = null;
+        bool burning = source != null;
+        if (!burning && currentHealth < maxHealth)
             currentHealth = Mathf.MoveTowards(currentHealth, maxHealth, regenRate * Time.deltaTime);
-            if (currentHealth < maxHealth)
-            {
-                isRegenerating = true;
-            }
-        }
-        burnEffect.SetActive(isBurning);
-        regenEffect.SetActive(isRegenerating);
+
+        bool healing = !burning && currentHealth < maxHealth;
+        if (burnEffect.activeSelf != burning) burnEffect.SetActive(burning);
+        if (regenEffect.activeSelf != healing) regenEffect.SetActive(healing);
     }
 }
