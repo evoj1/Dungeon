@@ -634,6 +634,67 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1001 &516359594
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3595954777958532985, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_Name
+      value: golem
+      objectReference: {fileID: 0}
+    - target: {fileID: 3595954777958532985, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.10365
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.27206
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5264097699743735886, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -2420,6 +2481,67 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1001 &1729970807
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.10365
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.27206
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3135427846104903318, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6010605819585366433, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_Name
+      value: hunter
+      objectReference: {fileID: 0}
+    - target: {fileID: 6010605819585366433, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
 --- !u!1 &1745997621
 GameObject:
   m_ObjectHideFlags: 0
@@ -2468,14 +2590,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e35debfda1976954faed2b3aef8d8b92, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveManager
-  skeletonPrefab: {fileID: 0}
-  hunterPrefab: {fileID: 0}
-  golemPrefab: {fileID: 0}
-  spawnPoints: []
-  groupSize: 0
-  firstSpawnDelay: 0
-  spawnInterval: 0
-  waveBreakDuration: 0
+  skeletonPrefab: {fileID: -9008476050541542000, guid: af0076a427027a44385ebcee3afb8c27, type: 3}
+  hunterPrefab: {fileID: 6701633164880237659, guid: f3937e82d9be39444a1a0c1c64412438, type: 3}
+  golemPrefab: {fileID: 4579712424142674563, guid: dd76bd7932055aa458306bd0e1e0ec62, type: 3}
+  spawnPoints:
+  - {fileID: 825278850}
+  - {fileID: 1612780225}
+  - {fileID: 1463735349}
+  - {fileID: 520273605}
+  waves:
+  - skeletonCount: 6
+    hunterCount: 0
+    golemCount: 0
+  - skeletonCount: 6
+    hunterCount: 3
+    golemCount: 0
+  - skeletonCount: 6
+    hunterCount: 4
+    golemCount: 2
+  groupSize: 3
+  firstSpawnDelay: 1
+  spawnInterval: 4
+  waveBreakDuration: 5
   currentWaveIndex: 0
   spawnedCount: 0
   spawnTimer: 0
@@ -2636,3 +2772,5 @@ SceneRoots:
   - {fileID: 1060231177}
   - {fileID: 2047864680}
   - {fileID: 1745997622}
+  - {fileID: 516359594}
+  - {fileID: 1729970807}
