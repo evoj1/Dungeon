@@ -26,9 +26,27 @@ public sealed class DungeonHud : MonoBehaviour
     [SerializeField] private CanvasGroup announcement;
     [SerializeField] private Slider healthBar;
 
+    private Canvas uiCanvas;
+    private float lastScale;
     private int lastHealth, lastHeat, lastWave, lastSeconds;
     private float cueTime;
     private readonly string[] numerals = { "I", "II", "III" };
+
+    private void Awake()
+    {
+        uiCanvas = GetComponent<Canvas>();
+    }
+
+    private void LateUpdate()
+    {
+        // В окне Game размер текста в пикселях меняется даже при том же формате 16:9.
+        float scale = uiCanvas.scaleFactor;
+        if (Mathf.Approximately(lastScale, scale)) return;
+
+        lastScale = scale;
+        foreach (Text label in GetComponentsInChildren<Text>())
+            label.SetAllDirty();
+    }
 
     public void Bind(GameSession game)
     {
