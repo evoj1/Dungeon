@@ -44,7 +44,6 @@ public class WaveManager : MonoBehaviour
     public bool Completed { get; private set; }
     public IReadOnlyList<EnemyHealth> Enemies => aliveElements;
 
-    // Запуск по кнопке и повторная игра используют один и тот же путь.
     public void BeginRun(Transform player)
     {
         keeper = player;
@@ -105,7 +104,6 @@ public class WaveManager : MonoBehaviour
             return;
         }
 
-        // Волна завершена, только когда вышла последняя группа и все враги погибли.
         if (aliveElements.Count > 0) return;
         if (WaveNumber == WaveCount)
         {
@@ -130,7 +128,6 @@ public class WaveManager : MonoBehaviour
         }
     }
 
-    // Пропускаем ворота, у которых стоит игрок или уже появился другой враг.
     private Transform FindFreeGate()
     {
         for (int i = 0; i < spawnPoints.Length; i++)
